@@ -1,4 +1,5 @@
-### This page contains the reference information for the sensors used in this project.  All of our sensors will extend the SendableBase class.  Here's the reference information for that http://first.wpi.edu/FRC/roborio/beta/docs/java/edu/wpi/first/wpilibj/SendableBase.html
+### This page contains the reference information for the sensors used in this project.  All of our sensors will extend the SendableBase class.  
+## Here's the reference information http://first.wpi.edu/FRC/roborio/beta/docs/java/edu/wpi/first/wpilibj/SendableBase.html
 
 
 ## **MaxBotix Ultrasonic Sensor**
