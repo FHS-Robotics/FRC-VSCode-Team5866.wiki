@@ -2,8 +2,8 @@
 #### Here's the reference information http://first.wpi.edu/FRC/roborio/beta/docs/java/edu/wpi/first/wpilibj/SendableBase.html
 
 
-## **MaxBotix Ultrasonic Sensor**
-#### * https://www.maxbotix.com/tutorials6/032-using-analog-voltage-pin-3.htm 
+## **MaxBotix Ultrasonic Sensor** 
+* https://www.maxbotix.com/tutorials6/032-using-analog-voltage-pin-3.htm 
 * Main tutorial that has the equations that we implement
 * https://www.chiefdelphi.com/t/java-maxbotix-ultrasonic-sensor-code/102578/2
 * https://www.maxbotix.com/Ultrasonic_Sensors/MB1200.htm 
