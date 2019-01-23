@@ -5,5 +5,8 @@
 ## **MaxBotix Ultrasonic Sensor**
 #### https://www.maxbotix.com/tutorials6/032-using-analog-voltage-pin-3.htm 
 https://www.chiefdelphi.com/t/java-maxbotix-ultrasonic-sensor-code/102578/2
+https://www.maxbotix.com/Ultrasonic_Sensors/MB1200.htm - For the 1200 model
+https://www.maxbotix.com/documents/XL-MaxSonar-EZ_Datasheet.pdf - PDF for all MaxBotix models
+
 
 These sensors will be used to determine the distance to an object from the robot. One thing we will need to think about is how the temperature of our environment affects the ultrasonic readings.
