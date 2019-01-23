@@ -3,7 +3,7 @@
 
 
 ## **MaxBotix Ultrasonic Sensor**
-#### https://www.maxbotix.com/tutorials6/032-using-analog-voltage-pin-3.htm \n-Main tutorial that has the equations that we implement
+#### https://www.maxbotix.com/tutorials6/032-using-analog-voltage-pin-3.htm /n-Main tutorial that has the equations that we implement
 https://www.chiefdelphi.com/t/java-maxbotix-ultrasonic-sensor-code/102578/2
 https://www.maxbotix.com/Ultrasonic_Sensors/MB1200.htm \n-For the 1200 model
 https://www.maxbotix.com/documents/XL-MaxSonar-EZ_Datasheet.pdf \n-PDF for all MaxBotix models
