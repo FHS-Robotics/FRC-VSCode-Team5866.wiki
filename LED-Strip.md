@@ -8,8 +8,8 @@ The LED strip we are using used 3 PWM pins, each to control the corresponding am
    * Here's the tutorial that was used to convert into code for the RoboRio
 * https://www.chiefdelphi.com/t/tweaking-pwm-output-period-for-dimming-leds/141079
    * A forum that is where I learned to use the setRaw() method
-
-
-
+<br/>
+<br/>
+<br/>
 
 #### Authored by Mark Dannemiller
