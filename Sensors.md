@@ -11,5 +11,5 @@
 * https://www.maxbotix.com/documents/XL-MaxSonar-EZ_Datasheet.pdf 
   * PDF for all MaxBotix models
 
-
+<br/>
 These sensors will be used to determine the distance to an object from the robot. One thing we will need to think about is how the temperature of our environment affects the ultrasonic readings.
