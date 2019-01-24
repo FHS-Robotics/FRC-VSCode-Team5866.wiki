@@ -1,4 +1,7 @@
+### About:
+
 The LED strip we are using used 3 PWM pins, each to control the corresponding amounts of red, green, and blue.  The subsystem for the LED strip uses the method SetColorOutput() to change the color of the strip over the PWM pins.  This method is called by the command SetLEDColor.
+<br/>
 
 ### Here are some reference links in case you want to read up on pulse width modulation and controlling the leds:
 
@@ -12,4 +15,5 @@ The LED strip we are using used 3 PWM pins, each to control the corresponding am
 <br/>
 <br/>
 
-#### Authored by Mark Dannemiller
+#### Authored by 
+-Mark Dannemiller
