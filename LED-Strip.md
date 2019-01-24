@@ -12,4 +12,4 @@ The LED strip we are using used 3 PWM pins, each to control the corresponding am
 
 
 
-Authored by Mark Dannemiller
+#### Authored by Mark Dannemiller
