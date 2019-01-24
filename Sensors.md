@@ -1,6 +1,8 @@
 ### This page contains the reference information for the sensors used in this project.  All of our sensors will extend the SendableBase class.  
-#### Here's the reference information http://first.wpi.edu/FRC/roborio/beta/docs/java/edu/wpi/first/wpilibj/SendableBase.html
+<br/>
 
+#### Here's the reference information http://first.wpi.edu/FRC/roborio/beta/docs/java/edu/wpi/first/wpilibj/SendableBase.html
+<br/>
 
 ## **MaxBotix Ultrasonic Sensor** 
 * https://www.maxbotix.com/tutorials6/032-using-analog-voltage-pin-3.htm 
