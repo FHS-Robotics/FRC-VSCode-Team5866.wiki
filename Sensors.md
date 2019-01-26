@@ -20,4 +20,9 @@ These sensors will be used to determine the distance to an object from the robot
 <br/>
 
 ## **NavX Navigation Sensor**
+[Installing NavX libraries](https://pdocs.kauailabs.com/navx-mxp/software/roborio-libraries/java/) <br/>
+In order for the code that utilizes the NavX sensor to work on your computer, you will need to follow the instructions in the link above for installing the NavX libraries.
+
+<br/>
+
 [AHRS Documentation](https://www.kauailabs.com/public_files/navx-mxp/apidocs/java/com/kauailabs/navx/frc/AHRS.html)
