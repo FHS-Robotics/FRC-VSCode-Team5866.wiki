@@ -8,7 +8,7 @@
 1. After extraction has finished there should be a file named "Setup". Select the file and you should see many slides. Click next and all slides and click I agree on 2 5)slides.
 1. You will see a page that ask for Name,Organization,And serial number.For "name" put YOUR first and last name. For "organization" put FIRST robotics. Finally for serial number put 6)B04P65473.
 1. After you have finish all these steps click "Finish". This will install the two apps you need for driving and coding the robot.
-
+<br/>
 
 ### Please message me if you have any trouble.
                           -Aries Martinez# 
