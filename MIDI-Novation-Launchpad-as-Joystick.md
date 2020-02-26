@@ -34,3 +34,9 @@ For the launchpad mini, find this class in Launchpad.cs
 
 
 Make the fix of changing Name.contains("Launchpad") to "LPMini" and it should work 
+
+
+
+Original post where code was found via Chief Delphi:
+
+https://www.chiefdelphi.com/t/maximum-buttons-per-usb-joystick/340785
