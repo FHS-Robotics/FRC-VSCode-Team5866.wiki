@@ -2,6 +2,8 @@ This page will cover the topic of converting a Novation Launchpad into a joystic
 
 https://github.com/jreneew2/Launchpad-Controller
 
+Additionally, you'll need vJoy, a program that emulates joysticks and is the application that our app implements.
+
 You're going to have to have Visual Studio if you are rebuilding the application from this repository (not Visual Studio Code, the actual program Visual Studio).  Run the project with the Launchpad connected, but before you do make this change.
 
 
